@@ -9,8 +9,6 @@
 #   docs: explain rate limiting
 #
 # Git runs this with the path of the commit message file as $1.
-# CI (.github/workflows/commit-messages.yml) reuses this script, so the rule
-# lives in one place.
 #
 # Enable locally with: make hooks
 

@@ -106,7 +106,7 @@ New packages follow the same idea: one clear responsibility per package, named a
   (explicit file paths, no `git add .`), then **stop** for questions.
 - **Never commit or push.** The user commits. Messages follow Conventional Commits
   (`feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, `revert`),
-  enforced by the commit-msg hook and CI.
+  enforced by the local commit-msg hook (`make hooks`).
 - **Design decisions belong to the user.** Present the options, trade-offs and a recommendation;
   record the decision in the decision log under `docs/application/`.
 - **Keep the trackers current:** update `docs/plan.md` and `docs/requirements.md` after each step.

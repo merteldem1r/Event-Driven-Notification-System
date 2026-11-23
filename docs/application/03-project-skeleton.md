@@ -19,7 +19,7 @@
 | Commands | `Makefile` | `run-api`, `test`, `lint`, `check`, `up`, `down`, `infra-up`, `logs`, `hooks` |
 | Linting | `.golangci.yml` | golangci-lint v2 (standard linters + bodyclose, errorlint, gosec, misspell, noctx, unconvert; gofmt/goimports), run in Docker with a pinned version |
 | CI | `.github/workflows/ci.yml` | On every push/PR: golangci-lint, `go vet`, `go test -race` |
-| Commit rules | `.githooks/commit-msg`, `.github/workflows/commit-messages.yml` | Conventional Commits, checked locally and in CI |
+| Commit rules | `.githooks/commit-msg` | Conventional Commits, checked locally (the CI check was removed later, D26) |
 
 ## How it works
 

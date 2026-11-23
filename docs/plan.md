@@ -15,7 +15,7 @@ Status: `[x]` done, `[ ]` not done. The next step is marked **(next)**.
 
 ## Phase 0 · Understand the product
 - [x] 0.1 Read the requirements; explain the product from scratch (`docs/application/01-understanding-the-project.md`)
-- [x] 0.2 Commit-message hook + CI check (Conventional Commits)
+- [x] 0.2 Commit-message hook + CI check (Conventional Commits); the CI check removed later (D26), the local hook stays
 
 ## Phase 1 · Key design decisions
 - [x] 1.1 D1 queue = PostgreSQL, D2 rate limiter = Redis, D3 tooling (`docs/application/02-design-decisions.md`)

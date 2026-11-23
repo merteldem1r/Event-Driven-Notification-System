@@ -16,7 +16,7 @@
 | `smoke` | the built image and Compose stack work: both `/health` are `200`, one notification reaches `sent` | `make smoke` |
 | `image` | the Dockerfile builds; on `main`, pushes `ghcr.io/merteldem1r/event-driven-notification-system` | `docker build .` |
 
-The separate `commit-messages` workflow still checks Conventional Commits.
+Commit messages are checked only by the local hook (`make hooks`, D26).
 
 ## How it works
 

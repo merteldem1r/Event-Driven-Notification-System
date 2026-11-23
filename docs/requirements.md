@@ -69,13 +69,13 @@ Status values: **Done**, **Partial**, **Todo**.
 | OPT-3 | Template system with variable substitution | Done | 11 | Immutable templates with `{{name}}` placeholders (create, get, list); notifications use `template` + `variables` instead of `content`, rendered at creation (D22) |
 | OPT-4 | WebSocket real-time status updates | Todo | 12 | Redis pub/sub between worker and API |
 | OPT-5 | Distributed tracing | Todo | 13 | OpenTelemetry + Jaeger |
-| OPT-6 | GitHub Actions CI/CD: automated testing and linting | Done | 2, 14 | Lint, vet, tests with the race detector, govulncheck, migrations up/down/up, smoke test of the full stack, commit-message check; Docker image built on every run and published to GHCR from main (D23) |
+| OPT-6 | GitHub Actions CI/CD: automated testing and linting | Done | 2, 14 | Lint, vet, tests with the race detector, govulncheck, migrations up/down/up, smoke test of the full stack; Docker image built on every run and published to GHCR from main (D23) |
 
 ## 7. Deliverables
 
 | ID | Deliverable | Status | Phase | Notes |
 |---|---|---|---|---|
-| DEL-1 | Repository with clean commit history | Partial | all | Conventional Commits enforced by hook + CI (done); ongoing |
+| DEL-1 | Repository with clean commit history | Partial | all | Conventional Commits enforced by the local commit-msg hook (done); ongoing |
 | DEL-2 | README.md: setup, architecture overview, API examples | Done | 15 | Idea and building blocks, getting started, how it works with Mermaid diagrams, design decisions, failure behavior, measured results, API and monitoring reference |
 | DEL-3 | Docker Compose: one-command setup (`docker compose up`) | Done | 2, 6 | api, worker, fake provider, migrations, PostgreSQL, Redis; works without any settings (the worker uses the fake provider unless `PROVIDER_URL` is set) |
 | DEL-4 | API documentation: Swagger/OpenAPI specification | Done | 4–15 | `docs/openapi.yaml` (OpenAPI 3.0.3) covers every endpoint; tests keep it in sync with the router and real responses; Swagger UI at `GET /docs`, the spec at `GET /openapi.yaml` |
